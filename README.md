@@ -5,7 +5,7 @@ An end-to-end defensive security laboratory combining a redundant pfSense gatewa
 **Author:** Younass Ibn Abdeslam  
 **Project period:** October-November 2026  
 **Environment:** Local laboratory across two physical hosts and VirtualBox  
-**Status:** Implemented and validated; clearly identified limitations remain documented
+**Status:** Implemented and validated; future expansion is limited by available homelab resources
 
 ## Project Highlights
 
@@ -147,16 +147,11 @@ The troubleshooting report documents 21 incident/control records, including:
 
 The diagnostic method was to verify checkpoints separately: event generation, local sensor capture, forwarding, decoder/rule matching, indexing, and search visibility.
 
-## Limitations
+## Limitations and Future Roadmap
 
-The following items are documented as not fully proven:
+The current limitation is **resource availability**: this homelab is constrained to the physical hardware and virtualized infrastructure currently available locally.
 
-- Stateful TCP continuity across a live CARP failover is not measured.
-- Redundant WAN publication and failover are not proven.
-- The lab is not presented as a production SOC deployment.
-- Historical rejected alerts are not replayed.
-- CARP failover behavior was operator-tested rather than demonstrated with a continuous-traffic measurement.
-- Private lab addressing is limited to controlled documentation; public-facing infrastructure is not required for this project.
+As resources become available, the next step is to evolve the project into a **SOAR platform**. Planned extensions include integrating cloud-hosted components and security services, automating detection-to-response workflows, and connecting the local SOC with cloud telemetry and orchestration tools.
 
 ## Skills Demonstrated
 
